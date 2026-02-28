@@ -1,0 +1,35 @@
+{{> header}}
+{{> menu}}
+
+<main>
+  <h2>Afegir nova pel·lícula</h2>
+
+  <form method="POST" action="/afegirPeli">
+
+    <label>Títol:</label>
+    <input type="text" name="title" required>
+
+    <label>Any de llançament:</label>
+    <input type="number" name="release_year" required>
+
+    <label>Rating:</label>
+    <input type="text" name="rating" required>
+
+    <label>Descripció:</label>
+    <textarea name="description" required></textarea>
+
+    <label>ID de llenguatge:</label>
+    <input type="number" name="language_id" required>
+
+    <br><br>
+
+    <button type="submit">Afegir pel·lícula</button>
+  </form>
+
+  <br>
+  <a href="/movies">
+    <button>Tornar a les pel·lícules</button>
+  </a>
+</main>
+
+{{> footer}}
