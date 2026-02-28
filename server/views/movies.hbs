@@ -1,0 +1,28 @@
+{{> header}}
+{{> menu}}
+
+<main>
+  <div class="page-header">
+    <h2>Pellícules</h2>
+    <a href="/movieAdd" class="add-btn">
+      <button>+ Afegir nova pel·lícula</button>
+    </a>
+  </div>
+    
+  <div class="grid">
+    {{#each films}}
+      <div class="card">
+        <h3>{{title}}</h3>
+        <p><b>Any:</b> {{release_year}}</p>
+        <p><b>Rating:</b> {{rating}}</p>
+        <p><b>Actors:</b> <span class="actors">{{actors}}</span></p>
+        
+        <a href="/movie?id={{film_id}}" class="details-btn">
+          Veure detalls →
+        </a>
+      </div>
+    {{/each}}
+  </div>
+</main>
+
+{{> footer}}

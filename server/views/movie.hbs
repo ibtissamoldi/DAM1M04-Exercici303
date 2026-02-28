@@ -1,0 +1,30 @@
+{{> header}}
+{{> menu}}
+
+<main>
+  <h2>Detalls de la pel·lícula</h2>
+
+  <div class="card">
+    <h3>{{movie.title}}</h3>
+
+    <p><b>Any:</b> {{movie.release_year}}</p>
+    <p><b>Rating:</b> {{movie.rating}}</p>
+    <p><b>Descripció:</b></p>
+    <p>{{movie.description}}</p>
+    <p><b>ID de llenguatge:</b> {{movie.language_id}}</p>
+
+    <br>
+
+    <a href="/movieEdit?id={{movie.film_id}}">
+      <button>Editar pel·lícula</button>
+    </a>
+
+    <br><br>
+
+    <a href="/movies">
+      <button>Tornar a les pel·lícules</button>
+    </a>
+  </div>
+</main>
+
+{{> footer}}
