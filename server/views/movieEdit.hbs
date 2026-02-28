@@ -1,0 +1,43 @@
+{{> header}}
+{{> menu}}
+
+<main>
+  <h2>Editar Pelicula: {{movie.title}}</h2>
+
+  <form method="POST" action="/editarPeli">
+    <input type="hidden" name="film_id" value="{{movie.film_id}}">
+
+    <label>Títol:</label>
+    <input type="text" name="title" value="{{movie.title}}" required>
+
+    <label>Any de llançament:</label>
+    <input type="number" name="release_year" value="{{movie.release_year}}" required>
+
+    <label>Rating:</label>
+    <input type="text" name="rating" value="{{movie.rating}}" required>
+
+    <label>Descripció:</label>
+    <textarea name="description" required>{{movie.description}}</textarea>
+
+    <label>ID de llenguatge:</label>
+    <input type="number" name="language_id" value="{{movie.language_id}}" required>
+
+    <br><br>
+
+    <button type="submit">Desa els canvis</button>
+  </form>
+
+  <br>
+
+  <form method="POST" action="/esborrarPeli">
+    <input type="hidden" name="film_id" value="{{movie.film_id}}">
+    <button type="submit" class="delete-btn">Eliminar Pel·lícula</button>
+  </form>
+
+  <br>
+  <a href="/movies">
+    <button>Tornar a la llista de pel·lícules</button>
+  </a>
+</main>
+
+{{> footer}}
