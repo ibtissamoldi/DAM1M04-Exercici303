@@ -15,11 +15,10 @@ class Obj {
         this.pool.on('connection', (connection) => {
         connection.query(
             'SET SESSION group_concat_max_len = 1048576',
-            () => {} // ignore errors
+            () => {}
         );
         });
 
-        // Fixed: using parameters.database instead of this.db
         console.log('MySQL connected with destination: ' + parameters.database)
     }
 
